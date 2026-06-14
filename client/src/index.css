@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", system-ui, sans-serif;
+  --font-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --color-kidrove-coral: #ff6b6b;
+  --color-kidrove-sky: #4ecdc4;
+  --color-kidrove-sun: #ffe66d;
+  --color-kidrove-green: #6bcb77;
+  --color-kidrove-purple: #7c5cbf;
+  --color-kidrove-navy: #2d3561;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
